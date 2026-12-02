@@ -14,4 +14,4 @@ firmware, operating system internals.
 
 Currently looking for an embedded/firmware or systems programming internship.
 
-📫 zola.kacper@gmail.com · [LinkedIn](https://www.linkedin.com/in/kacper-zola)
+📫 zola.kacper@gmail.com · [LinkedIn](https://www.linkedin.com/in/kacper-zo%C5%82a-09b13033a/)
